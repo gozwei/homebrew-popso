@@ -1,8 +1,8 @@
 class Popso < Formula
   desc "Open-source LP, MILP, QP, MIQP, QCQP and SOCP solver"
   homepage "https://github.com/gozwei/popso"
-  url "https://github.com/gozwei/popso/archive/refs/tags/v0.27.0.tar.gz"
-  sha256 "7e39b3f6adac66f1e919e9ca310271e3248213c39f9ab4614d0c09347b8c53ef"
+  url "https://github.com/gozwei/popso/archive/refs/tags/v0.28.0.tar.gz"
+  sha256 "6a456ed6f9ba050667c02cb1335e4e0eca4dbb1c33c04f0a0f76c91bac47077f"
   license "Apache-2.0"
   head "https://github.com/gozwei/popso.git", branch: "main"
 
